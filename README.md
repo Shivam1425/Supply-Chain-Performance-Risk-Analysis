@@ -1,8 +1,3 @@
-# End-to-End Supply Chain Performance and Delivery Risk Analysis
-
-* **Recommended GitHub Repository Name:** `supply-chain-performance-risk-analysis`
-* **Recommended Description:** `End-to-end data analytics pipeline (Python + SQL + Excel) evaluating supply chain performance, late delivery risks, and profit leakage to prioritize operations fixes by commercial impact.`
-
 **Author:** Shivam Kumar  
 **Project Type:** Python + SQL + Excel Analyst Pipeline  
 **Primary Goal:** Identify where delivery risk is destroying commercial value, then prioritize fixes by business impact.
